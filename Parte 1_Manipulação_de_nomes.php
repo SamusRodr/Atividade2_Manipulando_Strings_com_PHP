@@ -9,4 +9,4 @@ print "Quantidade de caracteres: " . mb_strlen($nome_sem_espaco);
 print "\nNome em letras maiúsculas: " . strtoupper($nome);
 print "\nNome em letras maiúsculas: " . strtolower($nome);
 print "\nPrimeiro nome: " . $primeiro_nome[0];
-print "\nNome subistituindo A por @: " . str_replace("a", "@", $nome);
+print "\nNome substituindo A por @: " . str_replace("a", "@", $nome);
